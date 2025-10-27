@@ -1,0 +1,18 @@
+[0;1;32m●[0m settings-api.service - Settings API
+     Loaded: loaded (]8;;file://zoozoo/etc/systemd/system/settings-api.service/etc/systemd/system/settings-api.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Mon 2025-10-27 10:08:39 UTC; 3min 26s ago
+   Main PID: 67398 (gunicorn)
+      Tasks: 3 (limit: 1716)
+     Memory: 27.6M (peak: 27.9M)
+        CPU: 555ms
+     CGroup: /system.slice/settings-api.service
+             ├─[0;38;5;245m67398 /usr/bin/python3 /usr/bin/gunicorn --bind 0.0.0.0:8003 --workers 2 index:handler[0m
+             ├─[0;38;5;245m67405 /usr/bin/python3 /usr/bin/gunicorn --bind 0.0.0.0:8003 --workers 2 index:handler[0m
+             └─[0;38;5;245m67406 /usr/bin/python3 /usr/bin/gunicorn --bind 0.0.0.0:8003 --workers 2 index:handler[0m
+
+Oct 27 10:08:39 zoozoo systemd[1]: Started settings-api.service - Settings API.
+Oct 27 10:08:40 zoozoo gunicorn[67398]: [2025-10-27 10:08:40 +0000] [67398] [INFO] Starting gunicorn 20.1.0
+Oct 27 10:08:40 zoozoo gunicorn[67398]: [2025-10-27 10:08:40 +0000] [67398] [INFO] Listening at: http://0.0.0.0:8003 (67398)
+Oct 27 10:08:40 zoozoo gunicorn[67398]: [2025-10-27 10:08:40 +0000] [67398] [INFO] Using worker: sync
+Oct 27 10:08:40 zoozoo gunicorn[67405]: [2025-10-27 10:08:40 +0000] [67405] [INFO] Booting worker with pid: 67405
+Oct 27 10:08:40 zoozoo gunicorn[67406]: [2025-10-27 10:08:40 +0000] [67406] [INFO] Booting worker with pid: 67406
